@@ -1,0 +1,188 @@
+body{
+    background-color: #0f172a;
+    color: white;
+    margin: 0;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 200px;
+    padding-top: 20px;
+    
+}
+
+ul{
+    display: flex;
+    gap: 100px;
+    list-style: none;
+}
+
+.a1{
+    font-weight: bold;
+    font-size: 50px;
+    transition: 0.3s;
+}
+.a1:hover{
+    color: cyan;
+}
+
+.hero{
+    margin-left: 10px;
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+
+.button{
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    gap: 10px;
+    margin-left: -10px;
+}
+
+.btn1{
+    background-color: purple;
+    color: white;
+    border: 1px solid white;
+    transition: 0.3s;
+    
+    
+}
+
+.btn1:hover{
+    background-color: purple;
+    color: black;
+    transform: translate(-2px);
+}
+
+.btn2{
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    transition: 0.3s;
+}
+
+.btn2:hover{
+    background-color: white;
+    color: black;
+    transform: translate(-2px);
+}
+
+.image1{
+    width: 200px;
+    height: 200px;
+    margin-right: 100px;
+    border-radius: 50px;
+    box-shadow: 0px 0px 15px cyan;
+    transform: scale(1.05);
+}
+.ram{
+    font-size: 60px;
+    color: cyan;
+}
+
+.sarfraj{
+    color: #b0b0b0;
+}
+
+.about{
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 10px;
+    color: #00e5ff;
+}
+
+.line{
+    line-height: 25px;
+    font-weight: 100;
+    margin-left: 10px;
+}
+
+.hd{
+    margin-left: 10px;
+    font-size: 40px;
+}
+
+.skills-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.skill-card{
+    border: 1px solid cyan;
+    padding: 15px 25px;
+}
+
+.contect{
+    margin-left: 10px;
+    font-size: 40px;
+    font-weight: 100;
+}
+
+.phone{
+    margin-left: 15px;
+    font-weight: 100;
+    line-height: 25px;
+    position: relative;
+    top: -10px;
+}
+
+.project-card{
+    border: 1px solid cyan;
+    padding: 20px;
+    margin-top: 20px;
+    width: 300px;
+
+    
+}
+
+.project-card{
+    transition: 0.3s;
+}
+
+.project-card:hover{
+    transform: translatey(-5px);
+}
+
+.sameer:hover a{
+    color: cyan;
+}
+.sameer a{
+    text-decoration: none;
+    color: white;
+}
+
+.skill-card{
+    transition: 0.3s;
+}
+
+.skill-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 0px 5px cyan;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.abc{
+    text-align: center;
+}
+
+
+
+
+
+
+
+
