@@ -50,7 +50,7 @@ ul{
 }
 
 .btn1{
-    background-color: purple;
+    background-color: white;
     color: white;
     border: 1px solid white;
     transition: 0.3s;
@@ -62,6 +62,7 @@ ul{
     background-color: purple;
     color: black;
     transform: translate(-2px);
+    
 }
 
 .btn2{
